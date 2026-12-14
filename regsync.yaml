@@ -23717,6 +23717,12 @@ sync:
 - source: quay.io/tigera/operator:v1.44.1
   target: stgregistry.suse.com/rancher/mirrored-calico-operator:v1.44.1
   type: image
+- source: rancher/aks-operator:v1.1.0
+  target: stgregistry.suse.com/rancher/aks-operator:v1.1.0
+  type: image
+- source: rancher/aks-operator:v1.9.0
+  target: stgregistry.suse.com/rancher/aks-operator:v1.9.0
+  type: image
 - source: rancher/cluster-proportional-autoscaler:1.7.1
   target: docker.io/rancher/mirrored-cluster-proportional-autoscaler:1.7.1
   type: image
