@@ -3310,6 +3310,13 @@ Artifacts:
   - v1.44.0
   - v1.44.1
   TargetArtifactName: mirrored-calico-operator
+- SourceArtifact: rancher/aks-operator
+  Tags:
+  - v1.1.0
+  - v1.9.0
+  TargetArtifactName: aks-operator
+  TargetRepositories:
+  - stgregistry.suse.com/rancher
 - SourceArtifact: rancher/cluster-proportional-autoscaler
   Tags:
   - 1.7.1
