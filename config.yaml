@@ -3781,6 +3781,13 @@ Artifacts:
   - 15.6.24.2
   - 16.0-16.3
   TargetArtifactName: mirrored-bci-busybox
+- SourceArtifact: registry.suse.com/bci/bci-init
+  Tags:
+  - "16"
+  TargetArtifactName: mirrored-bci-init
+  TargetRepositories:
+  - registry.suse.com/rancher
+  - stgregistry.suse.com/rancher
 - SourceArtifact: registry.suse.com/bci/bci-micro
   Tags:
   - 15.4.14.3

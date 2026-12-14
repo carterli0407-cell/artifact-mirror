@@ -26351,6 +26351,12 @@ sync:
 - source: registry.suse.com/bci/bci-busybox:16.0-16.3
   target: stgregistry.suse.com/rancher/mirrored-bci-busybox:16.0-16.3
   type: image
+- source: registry.suse.com/bci/bci-init:16
+  target: registry.suse.com/rancher/mirrored-bci-init:16
+  type: image
+- source: registry.suse.com/bci/bci-init:16
+  target: stgregistry.suse.com/rancher/mirrored-bci-init:16
+  type: image
 - source: registry.suse.com/bci/bci-micro:15.4.14.3
   target: docker.io/rancher/mirrored-bci-micro:15.4.14.3
   type: image
