@@ -3338,6 +3338,7 @@ Artifacts:
 - SourceArtifact: rancher/harvester-cloud-provider
   Tags:
   - v0.2.10
+  - v0.2.11
   - v0.2.8
   - v0.2.9
   TargetArtifactName: harvester-cloud-provider

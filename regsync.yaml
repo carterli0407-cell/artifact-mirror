@@ -23807,6 +23807,9 @@ sync:
 - source: rancher/harvester-cloud-provider:v0.2.10
   target: registry.suse.com/rancher/harvester-cloud-provider:v0.2.10
   type: image
+- source: rancher/harvester-cloud-provider:v0.2.11
+  target: registry.suse.com/rancher/harvester-cloud-provider:v0.2.11
+  type: image
 - source: rancher/harvester-cloud-provider:v0.2.8
   target: registry.suse.com/rancher/harvester-cloud-provider:v0.2.8
   type: image
@@ -23815,6 +23818,9 @@ sync:
   type: image
 - source: rancher/harvester-cloud-provider:v0.2.10
   target: stgregistry.suse.com/rancher/harvester-cloud-provider:v0.2.10
+  type: image
+- source: rancher/harvester-cloud-provider:v0.2.11
+  target: stgregistry.suse.com/rancher/harvester-cloud-provider:v0.2.11
   type: image
 - source: rancher/harvester-cloud-provider:v0.2.8
   target: stgregistry.suse.com/rancher/harvester-cloud-provider:v0.2.8
