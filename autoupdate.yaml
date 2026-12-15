@@ -327,6 +327,16 @@
   - rancher/harvester
 - GithubRelease:
     Artifacts:
+    - SourceArtifact: rancher/helm-controller
+      TargetArtifactName: helm-controller
+    LatestOnly: true
+    Owner: k3s-io
+    Repository: helm-controller
+  Name: helm-controller
+  Reviewers:
+  - rancher/k3s
+- GithubRelease:
+    Artifacts:
     - SourceArtifact: rancher/klipper-helm
       TargetArtifactName: klipper-helm
     LatestOnly: true
