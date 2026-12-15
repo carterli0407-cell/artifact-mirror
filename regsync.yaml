@@ -23852,6 +23852,12 @@ sync:
 - source: rancher/harvester-csi-driver:v0.2.9
   target: stgregistry.suse.com/rancher/harvester-csi-driver:v0.2.9
   type: image
+- source: rancher/helm-controller:v0.17.11
+  target: registry.suse.com/rancher/helm-controller:v0.17.11
+  type: image
+- source: rancher/helm-controller:v0.17.11
+  target: stgregistry.suse.com/rancher/helm-controller:v0.17.11
+  type: image
 - source: rancher/klipper-helm:v0.13.3-build20261014
   target: registry.suse.com/rancher/klipper-helm:v0.13.3-build20261014
   type: image
